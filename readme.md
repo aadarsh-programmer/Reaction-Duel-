@@ -1,7 +1,7 @@
 ⚔️ Reaction Duel
 
 A fast-paced, reflex-based boss battle game built with vanilla HTML5, CSS3, and JavaScript. Created for Hack Club Battletown.
-🔗 Live Demo: Play Reaction Duel (Replace with your GitHub Pages link)
+🔗 Live Demo: Play Reaction Duel https://aadarsh-programmer.github.io/Reaction-Duel-/
 
 🎮 How to Play
 
