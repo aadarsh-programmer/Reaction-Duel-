@@ -21,6 +21,9 @@ A fast-paced, reflex-based boss battle game built with vanilla HTML5, CSS3, and 
 • Keyboard & Mouse Support: Play smoothly with mouse clicks, taps, or the Space bar.
 • Zero Dependencies: Built purely with standard web technologies—no external libraries or assets required.
 
+Hidden Secret
+Easter Egg: I added a secret Konami Code easter egg to the game! How to trigger it: 1. Open the live game page. 2. Press the following keys in order on your keyboard: Up, Up, Down, Down, Left, Right, Left, Right, B, A. You found the hidden secret! +500 Bonus Points!
+
 🛠️ Tech Stack
 
 • HTML5 — Semantic arena layout
