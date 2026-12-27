@@ -19,4 +19,8 @@ Live Demo: Play Reaction Duel https://aadarsh-programmer.github.io/Reaction-Duel
 Hidden Secret
 Easter Egg: I added a secret Konami Code easter egg to the game! How to trigger it: 1. Open the live game page. 2. Press the following keys in order on your keyboard: Up, Up, Down, Down, Left, Right, Left, Right, B, A. You found the hidden secret! +500 Bonus Points!
 
+project img
+<img width="1920" height="1080" alt="Screenshot (276)" src="https://github.com/user-attachments/assets/bae26127-9b07-48d6-8fa8-64985cc366a8" />
 
+Ai usage 
+i used to for debugging and little bit js also 
