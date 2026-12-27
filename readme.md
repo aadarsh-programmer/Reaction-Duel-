@@ -1,7 +1,8 @@
  Reaction Duel
 
-A fast-paced, reflex-based boss battle game built with vanilla HTML5, CSS3, and JavaScript.Created for Hack Club Battletown.
-🔗 Live Demo: Play Reaction Duel https://aadarsh-programmer.github.io/Reaction-Duel-/
+A fast-paced, reflex-based boss battle game built with vanilla HTML5, CSS3, and JavaScript.
+
+Live Demo: Play Reaction Duel https://aadarsh-programmer.github.io/Reaction-Duel-/
 
  How to Play
 
@@ -18,5 +19,4 @@ A fast-paced, reflex-based boss battle game built with vanilla HTML5, CSS3, and 
 Hidden Secret
 Easter Egg: I added a secret Konami Code easter egg to the game! How to trigger it: 1. Open the live game page. 2. Press the following keys in order on your keyboard: Up, Up, Down, Down, Left, Right, Left, Right, B, A. You found the hidden secret! +500 Bonus Points!
 
-Use code with caution.
-2. Open the project folder and launch index.html in any modern web browser.
+
